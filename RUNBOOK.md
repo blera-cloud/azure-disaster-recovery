@@ -1,6 +1,6 @@
 # Disaster recovery operating runbook
 
-**Design-only example.** This runbook is for a fictional application. It is not an approved procedure for an existing environment. Never initiate a real failover, shutdown, DNS change, write test, or deletion without the appropriate incident/change authority and environment-specific validation.
+This runbook outlines recovery for a fictional application. It is not an approved procedure for an existing environment. Never initiate a real failover, shutdown, DNS change, write test, or deletion without the appropriate incident/change authority and environment-specific validation.
 
 ## Roles and controls
 
@@ -26,7 +26,7 @@ One active application writer and authoritative database primary at all times. D
 
 **Stop if:** replication status unknown/unhealthy, target lacks capacity, database writer cannot be determined, or required decision owner is unavailable. Escalate and document a revised recovery decision rather than assuming success.
 
-## 2. Isolated test failover (planned practice, not executed)
+## 2. Isolated test failover exercise
 
 1. Create or designate a separate test VNet with no production routes or live data dependencies. Use an isolated test SQL database populated with synthetic data; recovered apps must not connect to a production writer. Ensure duplicate hostnames cannot register in production DNS.
 2. Recovery Services vault → Site Recovery → Recovery Plans → select approved recovery plan → Test failover. Choose the appropriate recorded recovery point and isolated test network.

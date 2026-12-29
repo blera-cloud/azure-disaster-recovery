@@ -1,7 +1,5 @@
 # Azure Disaster Recovery | Cross-Region Application Architecture
 
-**Status:** Independent architecture case study · Design only · Not deployed or tested
-
 This project proposes a regional disaster recovery strategy for a fictional internal service at Northstar Services. It illustrates how to coordinate recovery of Azure virtual machines, an Azure SQL Database dependency, private networking, and application availability. It does not contain employer information or production configurations.
 
 [Operational runbook: failover, reprotection and failback](RUNBOOK.md)
